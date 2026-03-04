@@ -1,0 +1,24 @@
+[
+  {
+    "id": "1",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "age": 25,
+    "createdAt": "2024-01-01T10:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "age": 30,
+    "createdAt": "2024-01-02T11:30:00.000Z"
+  },
+  {
+    "id": "c9354a68-3488-4319-9d14-87c2c1815a9e",
+    "name": "Серега",
+    "email": "ymnai@gmail.com",
+    "age": 23,
+    "createdAt": "2026-03-04T13:35:58.160Z",
+    "updatedAt": "2026-03-04T13:35:58.160Z"
+  }
+]
